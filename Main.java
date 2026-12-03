@@ -23,7 +23,7 @@ public class Main {
 
             try {
                 select = s.nextInt();
-                s.nextLine(); // consume leftover newline
+                s.nextLine(); 
 
                 switch (select) {
                     case 1:
@@ -45,7 +45,6 @@ public class Main {
                         warehouse.addProduct(new FoodProduct(foodId, foodName, foodPrice, foodQty, expiry));
                         break;
                     case 3:
-                        // adjust to your ElectronicProduct constructor
                         System.out.print("ID: ");
                         int elId = s.nextInt();
                         s.nextLine();
