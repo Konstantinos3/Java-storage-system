@@ -100,8 +100,8 @@ public class Main {
                 }
             } catch (InputMismatchException e) {
                 System.out.println("Invalid input. Please enter a number where one is expected.");
-                s.nextLine(); // discard the bad input
-                select = 0;   // keep the loop going
+                s.nextLine();
+                select = 0;
             }
         } while (select != 8);
 
